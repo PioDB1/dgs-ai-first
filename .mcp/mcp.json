@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "filesystem-rw": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./Prática 2 - V2/novatech-assistant/src",
+        "./Prática 2 - V2/novatech-assistant/specs",
+        "./Prática 2 - V2/novatech-assistant/skills",
+        "./Prática 2 - V2/novatech-assistant/prompts"
+      ]
+    },
+    "filesystem-ro": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./Prática 2 - V2/novatech-assistant/docs/novatech",
+        "./Prática 2 - V2/novatech-assistant/data/retrieval-corpus"
+      ]
+    },
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git", "--repository", "."]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"]
+    }
+  }
+}
